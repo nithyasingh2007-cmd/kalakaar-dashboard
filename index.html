@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KALAKAAR | Art Gallery SaaS Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-mark">K</div>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="KALAKAAR home">
+        <span class="brand-mark">K</span>
+        <span>KALAKAAR</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#artists">Artists</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#contact">Contact</a>
+        <a href="#login" class="login-link">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Curated art intelligence platform</p>
+        <h1>Discover Creativity Beyond Boundaries</h1>
+        <p class="hero-text">KALAKAAR brings galleries, artists, collectors, and analytics into one elegant SaaS workspace built for modern art businesses.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dashboard">Explore Dashboard</a>
+          <a class="btn btn-secondary" href="#gallery">View Gallery</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Featured gallery overview">
+        <div class="hero-art"></div>
+        <div class="hero-stat">
+          <strong class="counter" data-target="128">0</strong>
+          <span>curated collections</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-shell section-pad" id="dashboard">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <span class="brand-mark">K</span>
+          <button class="icon-btn" id="sidebarToggle" type="button" aria-label="Toggle sidebar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h12M4 17h16"/></svg>
+          </button>
+        </div>
+        <a class="side-link active" href="#dashboard">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h7V4H4v9Zm9 7h7V4h-7v16ZM4 20h7v-5H4v5Z"/></svg>
+          <span>Overview</span>
+        </a>
+        <a class="side-link" href="#gallery">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16 5-5 4 4 2-2 5 5M5 5h14v14H5z"/></svg>
+          <span>Gallery</span>
+        </a>
+        <a class="side-link" href="#artists">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a4 4 0 1 0-8 0M4 20a8 8 0 0 1 16 0"/></svg>
+          <span>Artists</span>
+        </a>
+        <a class="side-link" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg>
+          <span>Messages</span>
+        </a>
+      </aside>
+
+      <div class="dashboard-main">
+        <div class="dashboard-topbar">
+          <div>
+            <p class="eyebrow">Admin workspace</p>
+            <h2>Gallery Performance</h2>
+          </div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+              <input type="search" id="globalSearch" placeholder="Search artworks, artists">
+            </label>
+            <button class="icon-btn notification-btn" id="notificationBtn" type="button" aria-label="Notifications">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+              <span></span>
+            </button>
+            <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.5A8.5 8.5 0 1 1 11.5 3a7 7 0 0 0 9.5 9.5Z"/></svg>
+            </button>
+            <div class="profile">
+              <button class="profile-btn" id="profileBtn" type="button" aria-expanded="false">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=96&q=80" alt="Curator profile">
+                <span>Nithya</span>
+              </button>
+              <div class="profile-menu" id="profileMenu">
+                <a href="#dashboard">Profile</a>
+                <a href="#contact">Support</a>
+                <a href="#login">Sign out</a>
+              </div>
+            </div>
+          </div>
+          <div class="notification-panel" id="notificationPanel">
+            <strong>3 new updates</strong>
+            <p>Revenue crossed this month's target.</p>
+            <p>Two artist applications need review.</p>
+            <p>Visitor traffic is up 18 percent.</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="card-icon coral">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5zM8 16l3-4 3 3 2-2 1 3"/></svg>
+            </div>
+            <div>
+              <span>Total Artworks</span>
+              <strong class="counter" data-target="2840">0</strong>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="card-icon teal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a4 4 0 1 0-8 0M4 20a8 8 0 0 1 16 0"/></svg>
+            </div>
+            <div>
+              <span>Active Artists</span>
+              <strong class="counter" data-target="318">0</strong>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="card-icon gold">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6Z"/><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg>
+            </div>
+            <div>
+              <span>Visitors</span>
+              <strong class="counter" data-target="52140">0</strong>
+            </div>
+          </article>
+          <article class="stat-card">
+            <div class="card-icon violet">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <span>Revenue</span>
+              <strong><span class="counter" data-target="742">0</span>K</strong>
+            </div>
+          </article>
+        </div>
+
+        <div class="analytics-grid">
+          <section class="analytics-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">Analytics overview</p>
+                <h3>Monthly Engagement</h3>
+              </div>
+              <select id="chartMode" aria-label="Chart metric">
+                <option value="visits">Visitors</option>
+                <option value="sales">Sales</option>
+              </select>
+            </div>
+            <canvas id="analyticsChart" width="900" height="360" aria-label="Monthly analytics chart"></canvas>
+          </section>
+          <section class="activity-panel">
+            <div class="panel-title">
+              <div>
+                <p class="eyebrow">Live activity</p>
+                <h3>Recent Actions</h3>
+              </div>
+            </div>
+            <div class="timeline">
+              <p><span></span> New mixed-media artwork approved</p>
+              <p><span></span> Collector viewed Meera Shah portfolio</p>
+              <p><span></span> Online exhibit reached 8.9K views</p>
+              <p><span></span> Invoice generated for private sale</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad gallery-section" id="gallery">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured collection</p>
+          <h2>Gallery</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Artwork filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Abstract">Abstract</button>
+          <button class="filter-btn" data-filter="Portrait">Portrait</button>
+          <button class="filter-btn" data-filter="Sculpture">Sculpture</button>
+        </div>
+      </div>
+
+      <div class="art-grid" id="artGrid">
+        <article class="art-card" data-category="Abstract" data-search="chromatic silence aarav menon abstract">
+          <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=900&q=80" alt="Abstract artwork in a contemporary gallery">
+          <div class="art-body">
+            <span>Abstract</span>
+            <h3>Chromatic Silence</h3>
+            <p>Aarav Menon</p>
+            <div class="art-actions">
+              <button type="button">Like</button>
+              <button type="button">View</button>
+            </div>
+          </div>
+        </article>
+        <article class="art-card" data-category="Portrait" data-search="golden gaze meera shah portrait">
+          <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?auto=format&fit=crop&w=900&q=80" alt="Portrait painting on a gallery wall">
+          <div class="art-body">
+            <span>Portrait</span>
+            <h3>Golden Gaze</h3>
+            <p>Meera Shah</p>
+            <div class="art-actions">
+              <button type="button">Like</button>
+              <button type="button">View</button>
+            </div>
+          </div>
+        </article>
+        <article class="art-card" data-category="Sculpture" data-search="marble rhythm dev rao sculpture">
+          <img src="https://images.unsplash.com/photo-1564399580075-5dfe19c205f3?auto=format&fit=crop&w=900&q=80" alt="Sculpture in a museum gallery">
+          <div class="art-body">
+            <span>Sculpture</span>
+            <h3>Marble Rhythm</h3>
+            <p>Dev Rao</p>
+            <div class="art-actions">
+              <button type="button">Like</button>
+              <button type="button">View</button>
+            </div>
+          </div>
+        </article>
+        <article class="art-card" data-category="Abstract" data-search="neon monsoon zoya khan abstract">
+          <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=80" alt="Colorful modern artwork detail">
+          <div class="art-body">
+            <span>Abstract</span>
+            <h3>Neon Monsoon</h3>
+            <p>Zoya Khan</p>
+            <div class="art-actions">
+              <button type="button">Like</button>
+              <button type="button">View</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad artists-section" id="artists">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Creative network</p>
+          <h2>Artists</h2>
+        </div>
+      </div>
+      <div class="artist-grid">
+        <article class="artist-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Meera Shah">
+          <h3>Meera Shah</h3>
+          <p>Portrait Painter</p>
+          <div class="socials">
+            <a href="#" aria-label="Meera Shah Instagram">Ig</a>
+            <a href="#" aria-label="Meera Shah X">X</a>
+            <a href="#" aria-label="Meera Shah LinkedIn">In</a>
+          </div>
+        </article>
+        <article class="artist-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Aarav Menon">
+          <h3>Aarav Menon</h3>
+          <p>Abstract Artist</p>
+          <div class="socials">
+            <a href="#" aria-label="Aarav Menon Instagram">Ig</a>
+            <a href="#" aria-label="Aarav Menon X">X</a>
+            <a href="#" aria-label="Aarav Menon LinkedIn">In</a>
+          </div>
+        </article>
+        <article class="artist-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=80" alt="Zoya Khan">
+          <h3>Zoya Khan</h3>
+          <p>Mixed Media</p>
+          <div class="socials">
+            <a href="#" aria-label="Zoya Khan Instagram">Ig</a>
+            <a href="#" aria-label="Zoya Khan X">X</a>
+            <a href="#" aria-label="Zoya Khan LinkedIn">In</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="forms-band section-pad" id="login">
+      <form class="form-card" id="loginForm" novalidate>
+        <p class="eyebrow">Secure access</p>
+        <h2>Login</h2>
+        <label>Email
+          <input type="email" name="email" placeholder="curator@kalakaar.com" required>
+          <small></small>
+        </label>
+        <label>Password
+          <input type="password" name="password" placeholder="Minimum 6 characters" minlength="6" required>
+          <small></small>
+        </label>
+        <button class="btn btn-primary" type="submit">Login</button>
+        <p class="form-success" aria-live="polite"></p>
+      </form>
+
+      <form class="form-card" id="contact" novalidate>
+        <p class="eyebrow">Contact</p>
+        <h2>Talk to KALAKAAR</h2>
+        <label>Name
+          <input type="text" name="name" placeholder="Your name" required>
+          <small></small>
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+          <small></small>
+        </label>
+        <label>Message
+          <textarea name="message" rows="4" placeholder="Tell us about your gallery needs" required></textarea>
+          <small></small>
+        </label>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p class="form-success" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <a href="#home" class="brand">
+        <span class="brand-mark">K</span>
+        <span>KALAKAAR</span>
+      </a>
+      <p>Art gallery management, analytics, and discovery for ambitious creative teams.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#gallery">Gallery</a>
+      <a href="#artists">Artists</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>hello@kalakaar.art</p>
+      <p>+91 98765 43210</p>
+      <div class="socials">
+        <a href="#" aria-label="KALAKAAR Instagram">Ig</a>
+        <a href="#" aria-label="KALAKAAR X">X</a>
+        <a href="#" aria-label="KALAKAAR LinkedIn">In</a>
+      </div>
+    </div>
+    <p class="copyright">Copyright 2026 KALAKAAR. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
